@@ -10,6 +10,7 @@ def configure_interface():
         fileName = uploaded_file.name
         #Enviar para o blob storage
         blob_url = ""
+        
         if blob_url:
             st.write(f"Arquivo {fileName} enviado com sucesso para o Azure Blob Storage")
             credit_card_info = analize_credit_card(blob_url) #Chamar funçao de deteccao de informacoes de cartao de credito
